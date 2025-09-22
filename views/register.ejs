@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In</title>
+  <link rel="stylesheet" href="indexpr.css" />
+  <script src="indexscript.js"></script>
+</head>
+<body>
+  <form method="post" autocomplete="on" onsubmit="return FormValidation()">
+    <div class="sing-n-form">
+      <label for="email">Name</label>
+      <input type="email" id="email" class="txt-inpput" />
+      <p class="error_message" id="error_email"></p>
+
+      <label for="email"> Email</label>
+      <input type="email" id="email" class="txt-inpput" />
+      <p class="error_message" id="error_email"></p>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" class="txt-inpput" />
+      <p class="error_message" id="error-password"></p>
+
+      <div class="btn-and-remember">
+        <input type="submit" value="Register" class="btn" />
+      </div>
+    </div>
+  </form>
+</body>
+</html>
